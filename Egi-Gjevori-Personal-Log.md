@@ -1,5 +1,5 @@
 ## 20/03/2018
-*-Learned GitHub
-*-Overall Brainstorming
-*-Installed Android Studio (The environment we decided to use)
-*-Started learning using Adroid Studio
+-Learned GitHub <br>
+-Overall Brainstorming <br>
+-Installed Android Studio (The environment we decided to use)<br>
+-Started learning using Android Studio<br>
