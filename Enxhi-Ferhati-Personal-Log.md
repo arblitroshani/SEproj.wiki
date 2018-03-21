@@ -1,4 +1,4 @@
-## 20/03/2018
+## 18/03/2018
 -Installed GitHub <br>
 -Installed Android Studio
 -Overall Brainstorming <br>
