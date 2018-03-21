@@ -1,4 +1,4 @@
-## 20/03/2018
+## 18/03/2018
 -Installed and learned GitHub <br>
 -Proposed my topic<br>
 -Brainstorm on the chosen topic (by Enxhi)<br>
