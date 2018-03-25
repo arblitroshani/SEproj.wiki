@@ -5,6 +5,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-technologies<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-libraries<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-limitations<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-requirements<br>
 -As a client representative created an idea how a user or admin should behave<br>
 
 ## 18/03/2018
