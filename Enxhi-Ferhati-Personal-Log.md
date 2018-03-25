@@ -1,10 +1,3 @@
-## 18/03/2018
--Installed GitHub <br>
--Installed Android Studio
--Overall Brainstorming <br>
--Learned git and GitHub<br>
--Proposed the topic that was chosen
-
 ## 20/03/2018
 In the research phase of the project I had the task to meet with one of the big clinics in Tirana and talked about:
 * How dentists keep the medical file of each patient
@@ -14,4 +7,11 @@ In the research phase of the project I had the task to meet with one of the big 
 * How are the salaries calculated 
 * Ect.
 
-Also I started learning the new technologies needed for this project.
+Also I started learning the new technologies needed for this project.<br>
+
+## 18/03/2018
+-Installed GitHub <br>
+-Installed Android Studio
+-Overall Brainstorming <br>
+-Learned git and GitHub<br>
+-Proposed the topic that was chosen
