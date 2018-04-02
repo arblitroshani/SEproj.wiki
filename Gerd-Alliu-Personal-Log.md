@@ -1,4 +1,18 @@
-## 20/03/2018
+## 30/03/2018
+* This week I worked on Android Development, based on Tutorials.
+* I did some research about requirements. <br>
+     -Specifically I worked on non-functional requirements, writing some personal drafts
+* I participated in the weekly meeting, where I did the following:<br>
+     -I contributed to the discussion, mainly in relation with technical issues.<br>
+     -I wrote a draft Executive Summary for the project<br>
+* I participated in the Friday meeting, and contributed with the following:<br>
+    -I wrote the Executive Summary<br>
+    -I wrote a portion of Section 3.1 (Functional Requirements)<br>
+    -I wrote Sections 3.2.1, 3.2.2, 3.2.4 in Non-functional Requirements<br>
+ 
+<hr>
+ 
+## 23/03/2018
 * This week I managed to write a detailed outline about the project requirements.
  	In the outline I tried to make the case for the benefits that our product brings.
  	In addition, I did some reading about the requirements with regard to the research phase.
@@ -13,6 +27,8 @@
  	This was a group task.
 * I spent time reading on design patterns that we intend to include in our project.
  	MVC and MVVM patterns were my primary focus.
+<hr>
+
   ## **18/03/2018**
 * I participated in the meeting on Tuesday
 * I learned GitHub commands and practiced
