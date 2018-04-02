@@ -1,10 +1,11 @@
 ## 02/04/2018
--Created some of the Functional Requirements in section 3.1<br>
--Wrote section 2.4 on Constraints<br>
--Wrote section 2.5 on Dependencies<br>
--Wrote section 3.2.8 on Standards Compliances<br>
--Created first draft for section 4 on User Scenarios<br>
--Created first draft for section 4 on Use Cases<br>
+-On Requirements Specification<br>
+--Created some of the Functional Requirements in section 3.1<br>
+--Wrote section 2.4 on Constraints<br>
+--Wrote section 2.5 on Dependencies<br>
+--Wrote section 3.2.8 on Standards Compliances<br>
+--Created first draft for section 4 on User Scenarios<br>
+--Created first draft for section 4 on Use Cases<br>
 -Studied Firestore Database (Documentation, Tutorials, NOSQL language)
 -Studied Materialize (Documentation, Setup, materialize.css, materialize.js)
 
