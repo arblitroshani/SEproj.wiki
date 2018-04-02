@@ -1,3 +1,15 @@
+## 30/03/2018
+This week I started learning the technologies we want to implement in our system:
+* Cloud Firebase
+* Materialize front-end framework
+
+Participated in the weekly meeting and on the Friday meeting and did the following work in Requirements draft:
+
+* Wrote the section 2.1, 2.2, 2.3 in "Product/Service description"
+* Wrote the section 3.1 in "Function Requirements"
+* Wrote the section 3.9 in "Non-Functional Requirements"
+
+
 ## 20/03/2018
 In the research phase of the project I had the task to meet with one of the big clinics in Tirana and talked about:
 * How dentists keep the medical file of each patient
