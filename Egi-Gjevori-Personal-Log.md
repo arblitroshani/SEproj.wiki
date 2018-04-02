@@ -6,7 +6,7 @@
 --Wrote section 3.2.8 on Standards Compliances<br>
 --Created first draft for section 4 on User Scenarios<br>
 --Created first draft for section 4 on Use Cases<br>
--Studied Firestore Database (Documentation, Tutorials, NOSQL language)
+-Studied Firestore Database (Documentation, Tutorials, NOSQL language)<br>
 -Studied Materialize (Documentation, Setup, materialize.css, materialize.js)
 
 ## 25/03/2018
