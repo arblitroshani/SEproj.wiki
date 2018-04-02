@@ -1,5 +1,5 @@
 ## 02/04/2018
--On Requirements Specification<br>
+-On Requirements Specification:<br>
 --Created some of the Functional Requirements in section 3.1<br>
 --Wrote section 2.4 on Constraints<br>
 --Wrote section 2.5 on Dependencies<br>
