@@ -1,3 +1,8 @@
+## 09/04/2018
+-Continued working on user scenarios<br>
+-Experimented with Materialize (simple design based on sketches)<br>
+-Experimented with Firestore (created test database, get/add data)<br>
+
 ## 02/04/2018
 -On Requirements Specification:<br>
 --Created some of the Functional Requirements in section 3.1<br>
