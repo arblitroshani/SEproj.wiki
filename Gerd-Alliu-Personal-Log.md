@@ -1,3 +1,14 @@
+## 06/04/2018
+* This week I helped design some sketches for the application part. 
+* I helped define some Use Cases on paper.
+* I participated in the weekly meeting, where I moderated and helped the decision making. <br>
+-Specifically I raised a concern regarding the difficulties faced when using PHP and Firestore together.<br>
+-I tried to set up the environment in the Apache WebServer.
+* I explored and started making simple code snippets in Node.js
+* I helped with the initial implementations of the DB in Firestore.
+
+<hr>
+
 ## 30/03/2018
 * This week I worked on Android Development, based on Tutorials.
 * I did some research about requirements. <br>
