@@ -1,5 +1,14 @@
+## 06/04/2018
+-Designed the project's logo<br>
+-Recorded the last meeting<br>
+-Designed the Doctor's View Sketches and part of the Patient's <br>
+-Started implementing the first elements of the android app in Android Studio
+* The sliding navigation drawer with corresponding Fragments
+* Authentication flow with different providers (Google, phone number, etc.)
+* List of Services that gets populated dynamically from FireStore
+
 ## 30/03/2018
--Suggested on watching a 30 min introductory video to Firebase Cloud Firestore, which we will use for the backend<br>
+-Suggested watching a 30 min introductory video to Firebase Cloud Firestore, which we will use for the backend<br>
 -Initiated discussion regarding NoSQL databases<br>
 -Suggested on what is possible and what is not, in the technology stack that we chose, based on previous experience<br>
 -Checked with all the members if they had completed the assigned tasks<br>
