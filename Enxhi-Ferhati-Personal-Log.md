@@ -1,3 +1,9 @@
+## 06/04/2018
+This week:
+*  I participated in the weekly meeting and as assigned I learned more about Materialize front end framework and made some examples
+* Designed all website view sketches 
+* Made some examples with Firebase and learning how to connect it with php 
+
 ## 30/03/2018
 This week I started learning the technologies we want to implement in our system:
 * Cloud Firebase
