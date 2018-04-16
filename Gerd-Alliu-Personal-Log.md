@@ -1,4 +1,15 @@
-## 06/04/2018
+# 13/04/2017
+
+* This week I worked on the User Scenarios for the Administrator
+* I also worked on some Use Cases
+* I configured the server and build the login page for the web view <br>
+-- I worked on the Google Authentication and Sessioning <br>
+-- I worked on the need to manage and handle resources in the backend to ensure a successful authentication process
+* I worked on building some diagrams such as Activity diagrams.
+* I tested and build a simple admin panel page which for the web view.
+<hr>
+
+# 06/04/2018
 * This week I helped design some sketches for the application part. 
 * I helped define some Use Cases on paper.
 * I participated in the weekly meeting, where I moderated and helped the decision making. <br>
