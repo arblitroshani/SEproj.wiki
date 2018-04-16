@@ -1,3 +1,11 @@
+## 10/04/2018
+This week:
+* I participated in the weekly meeting 
+* Prepared the Doctors user scenarios
+* Prepared some of the use cases
+* Made some login and Admin Panel tests
+* Raised an issue about logistics management in the admin page
+
 ## 06/04/2018
 This week:
 *  I participated in the weekly meeting and as assigned I learned more about Materialize front end framework and made some examples
