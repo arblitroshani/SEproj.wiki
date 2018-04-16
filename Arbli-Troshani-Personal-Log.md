@@ -1,5 +1,5 @@
 ## 13/04/2018
--Prepared the Client's and Doctor's user scenarios<br>
+-Prepared the Client's user scenarios<br>
 -Prepared some of the use cases.<br>
 -Started implementing the sign in system in android <br>
 -Added initial data for the list of services<br>
