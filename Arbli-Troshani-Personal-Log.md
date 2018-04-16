@@ -1,3 +1,12 @@
+## 13/04/2018
+-Prepared the Client's and Doctor's user scenarios<br>
+-Prepared some of the use cases.<br>
+-Started implementing the sign in system in android <br>
+-Added initial data for the list of services<br>
+-Made an initial activity diagram for the android app, including structuring and separate views for each user type (Client, Doctor)<br>
+-Discussed with the group about some technical difficulties in managing appointments and treatments<br>
+
+
 ## 06/04/2018
 -Designed the project's logo<br>
 -Recorded the last meeting<br>
