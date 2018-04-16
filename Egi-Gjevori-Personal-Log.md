@@ -1,3 +1,7 @@
+## 16/04/2018
+-Added some of the Use Cases<br>
+-Edited the functional and non-functional requirements draft<br>
+
 ## 09/04/2018
 -Continued working on user scenarios<br>
 -Experimented with Materialize (simple design based on sketches)<br>
