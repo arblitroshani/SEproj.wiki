@@ -1,4 +1,14 @@
-# 13/04/2017
+# 07/05/2018
+
+* This week I began working on the Sequence Diagrams and the State Diagrams
+* I also worked on the web app<br>
+-- I worked on the communication pattern between back and front-end, using WebSockets.
+-- I defined the proper middle-ware functions to handle certain use cases.
+* I worked on the front-end design for the web app.
+
+<hr>
+
+# 13/04/2018
 
 * This week I worked on the User Scenarios for the Administrator
 * I also worked on some Use Cases
