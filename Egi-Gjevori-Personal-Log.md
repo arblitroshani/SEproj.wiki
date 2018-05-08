@@ -1,3 +1,8 @@
+## 08/05/2018
+-Looked at node.js
+-Started working on Class and Data Flow Diagram
+-Worked with Enxhi to create a UI template
+
 ## 16/04/2018
 -Added some of the Use Cases<br>
 -Edited the functional and non-functional requirements draft<br>
