@@ -1,7 +1,7 @@
 ## 08/05/2018
--Looked at node.js
--Started working on Class and Data Flow Diagram
--Worked with Enxhi to create a UI template
+-Looked at node.js <br>
+-Started working on Class and Data Flow Diagram<br>
+-Worked with Enxhi to create a UI template<br>
 
 ## 16/04/2018
 -Added some of the Use Cases<br>
