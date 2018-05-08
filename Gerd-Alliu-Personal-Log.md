@@ -2,7 +2,7 @@
 
 * This week I began working on the Sequence Diagrams and the State Diagrams
 * I also worked on the web app<br>
--- I worked on the communication pattern between back and front-end, using WebSockets.
+-- I worked on the communication pattern between back and front-end, using WebSockets.<br>
 -- I defined the proper middle-ware functions to handle certain use cases.
 * I worked on the front-end design for the web app.
 
