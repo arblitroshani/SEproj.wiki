@@ -1,3 +1,10 @@
+## 08/05/2018
+During this week:
+* I participated in the weekly meeting
+* I learned more about node.js and made some examples
+* I have started looking into collaboration diagram and component diagram and started making them
+* Worked with Egi to create the UI template
+
 ## 10/04/2018
 This week:
 * I participated in the weekly meeting 
@@ -36,8 +43,8 @@ In the research phase of the project I had the task to meet with one of the big 
 Also I started learning the new technologies needed for this project.<br>
 
 ## 18/03/2018
--Installed GitHub <br>
--Installed Android Studio
--Overall Brainstorming <br>
--Learned git and GitHub<br>
--Proposed the topic that was chosen
+* Installed GitHub <br>
+* Installed Android Studio
+* Overall Brainstorming <br>
+* Learned git and GitHub<br>
+* Proposed the topic that was chosen
