@@ -1,3 +1,12 @@
+## 05/05/2018
+-Made a structured plan for diving responsibilities in the design of the new diagrams and schemas<br>
+-Advised the other members on future work regarding the programming tasks<br>
+-Made a presentation to the other members for the database structure<br>
+-Made some sample data for testing purposes<br>
+-Talked with Gerd about synchronizing our work in the web and android segments<br>
+-Started implementing the appointments calendar for the user<br>
+-User requirements review, in order to be in track while developing the software<br>
+
 ## 13/04/2018
 -Prepared the Client's user scenarios<br>
 -Prepared some of the use cases.<br>
