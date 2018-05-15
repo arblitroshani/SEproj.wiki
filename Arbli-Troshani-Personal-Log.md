@@ -1,3 +1,10 @@
+## 14/05/2018
+-Did activity diagrams<br>
+-Did Entity Relationship Diagrams<br>
+-Started creating sample data in Cloud Firestore for testing, according to non-relational schema proposed<br>
+-Synchronised appointments with the web app module<br>
+
+
 ## 05/05/2018
 -Made a structured plan for diving responsibilities in the design of the new diagrams and schemas<br>
 -Advised the other members on future work regarding the programming tasks<br>
