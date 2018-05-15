@@ -1,4 +1,8 @@
 ## 08/05/2018
+-did data flow diagrams<br>
+-worked on class diagram<br>
+
+## 08/05/2018
 -Looked at node.js <br>
 -Started working on Class and Data Flow Diagram<br>
 -Worked with Enxhi to create a UI template<br>
