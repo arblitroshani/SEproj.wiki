@@ -1,3 +1,10 @@
+## 14/05/2019
+During this week:
+* I participated in the weekly meeting
+* I finished collaboration diagram
+* I did component diagram
+* started doing tests with node JS
+
 ## 08/05/2018
 During this week:
 * I participated in the weekly meeting
