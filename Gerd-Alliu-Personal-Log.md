@@ -1,3 +1,11 @@
+# 14/05/2018
+* This week I finished working on the Sequence Diagrams and the State Diagrams and other parts as well.
+* I also worked on the web app, completing several tasks<br>
+* I worked appointment synchronisation part.<br>
+* I defined the proper CRUD modules for most services in the system
+
+<hr>
+
 # 07/05/2018
 
 * This week I began working on the Sequence Diagrams and the State Diagrams
