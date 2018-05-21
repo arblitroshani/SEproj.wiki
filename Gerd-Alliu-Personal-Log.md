@@ -1,3 +1,13 @@
+# 21/05/2018
+* This week I revised the current work on the documentation.
+* I revised the work on Use Cases, recreating the diagrams
+* I also worked on the web app, completing several tasks<br>
+-- I worked on the CRUD parts for Services..<br>
+-- I configured storage functionality for handling media.<br>
+-- I tested a module called Twilio for appointment notifications. 
+
+<hr>
+
 # 14/05/2018
 * This week I finished working on the Sequence Diagrams and the State Diagrams and other parts as well.
 * I also worked on the web app, completing several tasks<br>
