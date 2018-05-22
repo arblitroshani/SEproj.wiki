@@ -1,3 +1,7 @@
+## 21/05/2018
+-did data deployment diagrams<br>
+-finished class doagram<br>
+
 ## 14/05/2018
 -did data flow diagrams<br>
 -worked on class diagram<br>
