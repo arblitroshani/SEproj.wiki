@@ -1,6 +1,9 @@
 ## 21/05/2018
 -did deployment diagram<br>
 -finished class diagram<br>
+-revised class diagram<br>
+-did some of the object diagrams<br>
+-looked at back-end and front-end communication with Socket.io
 
 ## 14/05/2018
 -did data flow diagrams<br>
