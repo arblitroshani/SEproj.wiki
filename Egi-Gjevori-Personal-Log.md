@@ -1,6 +1,6 @@
 ## 21/05/2018
--did deployment diagrams<br>
--finished class doagram<br>
+-did deployment diagram<br>
+-finished class diagram<br>
 
 ## 14/05/2018
 -did data flow diagrams<br>
