@@ -3,6 +3,7 @@ During this week:
 * I participated in the weekly meeting
 * I revised the collaboration diagrams
 * I finished object diagram
+* I worked with denormalization in Non relational databases 
 
 ## 14/05/2019
 During this week:
