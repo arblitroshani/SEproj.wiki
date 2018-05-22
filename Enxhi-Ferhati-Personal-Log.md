@@ -1,3 +1,9 @@
+## 21/05/2018
+During this week:
+* I participated in the weekly meeting
+* I revised the collaboration diagrams
+* I finished object diagram
+
 ## 14/05/2019
 During this week:
 * I participated in the weekly meeting
