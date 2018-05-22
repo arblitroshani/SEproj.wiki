@@ -1,3 +1,11 @@
+## 21/05/2018
+-Updated Component Diagram.<br>
+-Further work in the mobile application<br>
+-Restructured patient identification method, to make the process of identifying users that don't use the app.<br>
+-Finished appointment setting in the app (user's front).<br>
+-Worked on adding new feature: Reminder Notification for future confirmed appointments.<br>
+
+
 ## 14/05/2018
 -Did activity diagrams<br>
 -Did Entity Relationship Diagrams<br>
