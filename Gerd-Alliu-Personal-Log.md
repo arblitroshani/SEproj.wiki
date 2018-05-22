@@ -4,7 +4,7 @@
 * I also worked on the web app, completing several tasks<br>
 -- I worked on the CRUD parts for Services..<br>
 -- I configured storage functionality for handling media.<br>
--- I tested a module called Twilio for appointment notifications. 
+-- I tested Twilio integration for appointment notification SMSs. 
 
 <hr>
 
