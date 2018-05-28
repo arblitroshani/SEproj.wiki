@@ -1,26 +1,22 @@
 ## 21/05/2018
-During this week:
 * I participated in the weekly meeting
 * I revised the collaboration diagrams
 * I finished object diagram
 * I worked with denormalization in Non relational databases 
 
 ## 14/05/2019
-During this week:
 * I participated in the weekly meeting
 * I finished collaboration diagram
 * I did component diagram
 * started doing tests with node JS
 
 ## 08/05/2018
-During this week:
 * I participated in the weekly meeting
 * I learned more about node.js and made some examples
 * I have started looking into collaboration diagram and component diagram and started making them
 * Worked with Egi to create the UI template
 
 ## 10/04/2018
-This week:
 * I participated in the weekly meeting 
 * Prepared the Doctors user scenarios
 * Prepared some of the use cases
@@ -28,7 +24,6 @@ This week:
 * Raised an issue about logistics management in the admin page
 
 ## 06/04/2018
-This week:
 *  I participated in the weekly meeting and as assigned I learned more about Materialize front end framework and made some examples
 * Designed all website view sketches 
 * Made some examples with Firebase and learning how to connect it with php 
