@@ -1,3 +1,12 @@
+# 28/05/2018
+* This week I revised the current work on the diagrams.
+* I finalized the work on Use Case diagrams
+* I reviewed ERD and Activity Diagrams and made the final schemas
+* I worked on a functionality on the web app, related to User Management
+* I refactored parts of the code to implement a hybrid MVC & PAC architecture
+
+<hr>
+
 # 21/05/2018
 * This week I revised the current work on the documentation.
 * I revised the work on Use Cases, recreating the diagrams
