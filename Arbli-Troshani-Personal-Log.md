@@ -1,3 +1,13 @@
+## 28/05/2018
+-Updated the final version of the ERD<br>
+-Updated Use Cases<br>
+-Revised the whole structure of the Functional Requirements document<br>
+-Uploaded the updated color scheme of the logo<br>
+-Gave tasks to the other group members, in relation with remaining schemes and diagrams<br>
+-Fixed some bugs on the mobile app<br>
+-Added preferences screen in the mobile app<br>
+-Added reminders for upcoming appointments<br>
+
 ## 21/05/2018
 -Updated Component Diagram.<br>
 -Further work in the mobile application<br>
