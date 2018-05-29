@@ -1,3 +1,9 @@
+## 29/05/2018
+-worked in parallel with Enxhi for timeline diagram <br>
+-and network diagram<br>
+-reviewed class diagram<br>
+-reviewed object diagrams<br>
+
 ## 21/05/2018
 -did deployment diagram<br>
 -finished class diagram<br>
