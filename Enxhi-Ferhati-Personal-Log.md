@@ -1,10 +1,18 @@
+## 28/05/2018
+* I worked in parallel with Egi for:
+ - timeline diagram
+ - network diagram
+* I revised object diagram
+* I revised class diagram
+
+
 ## 21/05/2018
 * I participated in the weekly meeting
 * I revised the collaboration diagrams
 * I finished object diagram
 * I worked with denormalization in Non relational databases 
 
-## 14/05/2019
+## 14/05/2018
 * I participated in the weekly meeting
 * I finished collaboration diagram
 * I did component diagram
