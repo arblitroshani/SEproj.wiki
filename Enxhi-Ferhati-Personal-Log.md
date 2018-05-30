@@ -1,6 +1,6 @@
 ## 28/05/2018
 * I worked in parallel with Egi for:
-1. timeline diagam
+1. timeline diagram
 2. network diagram
 3. stage graph
 * I revised object diagram
