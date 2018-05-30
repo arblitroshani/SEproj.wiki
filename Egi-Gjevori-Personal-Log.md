@@ -1,6 +1,7 @@
 ## 29/05/2018
 -worked in parallel with Enxhi for timeline diagram <br>
 -and network diagram<br>
+-and stage graph<br>
 -reviewed class diagram<br>
 -reviewed object diagrams<br>
 
